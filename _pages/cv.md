@@ -37,6 +37,8 @@ Publications
 
 Teaching
 ======
+* Fall 2026: Teaching Assistant, KAIST CS
+  * CS371: Introduction to Deep Learning
 * Spring 2026: Teaching Assistant, KAIST CS
   * CS103: Elements of AI
 * Fall 2023 - Spring 2025: KAIST Outreach Program (KSOP) Mentor
@@ -44,5 +46,5 @@ Teaching
  
 Academic Services
 ======
-* Reviewer: ICLR 2026 Workshop GRaM, ICML 2026 Workshop GFM
+* Reviewer: ICLR 2026 Workshop GRaM, ICML 2026 Workshop GFM, NeurIPS 2026 Workshop NeurReps, ICLR 2027
 
